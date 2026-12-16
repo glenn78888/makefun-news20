@@ -1,0 +1,9 @@
+export PATH="/Users/a1/.nvm/versions/node/v22.20.0/bin:/Users/a1/.local/bin:/Users/a1/.local/share/uv/python/cpython-3.13-macos-aarch64-none/bin:$PATH"
+export W=/Users/a1/makefun-news20
+export MAKEFUN_KIT=/Users/a1/makefun-news20/kit
+export MAKEFUN_KEYPAIR=/Users/a1/makefun-cover/secrets/makefun-keypair.json
+export MAKEFUN_CREDENTIALS=/Users/a1/makefun-cover/secrets/credentials
+export MAKEFUN_ORIGIN=https://make.fun
+export REPO=/Users/a1/makefun-news20-a
+export SLUG=news-image-20261120
+export SID=d34cb0f5-0bc0-40d3-8166-c350401fa8e4
